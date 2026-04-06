@@ -5,9 +5,20 @@ const word = 'javascript';
 
 // Dichiara la funzione qui.
 
+function contaVocali(stringa) {
+  let conteggio = 0;
+  const vocali = 'aeiou';
+  
+  for(let i = 0; i < stringa.length; i++) {
+    if(vocali.includes(stringa[i])) {
+      conteggio++;
+    }
+  }
+  return conteggio;
+}
 
 // Invoca la funzione qui e stampa il risultato in console
 
-
+console.log(contaVocali(word));
 
 //Risultato atteso se si passa 'javascript': 3 (a, a, i)
