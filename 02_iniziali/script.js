@@ -5,9 +5,16 @@ const names = ["Anna", "Luca", "Marco", "Adele", "Giovanni", "Alessandra"];
 
 // Dichiara la funzione qui.
 
+function estraiIniziali(arrayNomi) {
+  let risultato = [];
+  for(let i = 0; i < arrayNomi.length; i++) {
+    risultato.push(arrayNomi[i].charAt(0));
+  }
+  return risultato;
+}
 
 // Invoca la funzione qui e stampa il risultato in console
 
-
+console.log(estraiIniziali(names));
 
 //Risultato atteso: ["A", "L", "M", "A", "G", "A"]
